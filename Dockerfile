@@ -11,7 +11,7 @@ FROM openjdk:18
 # Create a directory named /app
 RUN mkdir /app
 # Copy the built JAR file from the build stage to /app in the new image
-COPY --from=build /home//spring_backend/gradle/src/build/libs/*.jar /app/spring-boot-application.jar
+COPY --from=build /home//spring_backend/gradle/src/backend_uek223/build/libs/*.jar /app/spring-boot-application.jar
 # Expose port 8080 for the Spring Boot application
 EXPOSE 8080
 # Run the Spring Boot application as a Java application with specified memory options
