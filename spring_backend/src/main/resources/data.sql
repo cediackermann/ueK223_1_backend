@@ -55,6 +55,5 @@ VALUES
 
     -- User authorities
     ('c6aee32d-8c35-4481-8b3e-a876a39b0c02', '7e5f6a7b-8c9d-ef01-2345-6789abcdef01'), -- USER_PROFILE_READ
-    ('c6aee32d-8c35-4481-8b3e-a876a39b0c02', '8f6a7b8c-9d0e-f123-4567-89abcdef0123'); -- USER_PROFILE_MODIFY
-
+    ('c6aee32d-8c35-4481-8b3e-a876a39b0c02', '8f6a7b8c-9d0e-f123-4567-89abcdef0123') -- USER_PROFILE_MODIFY
 ON CONFLICT DO NOTHING;
