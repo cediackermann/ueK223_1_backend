@@ -3,7 +3,7 @@ FROM gradle:jdk18 AS build
 # Copy the project files to the /home/gradle/src directory
 COPY --chown=gradle:gradle . /home/spring_backend/gradle/src
 # Set the working directory to /home/gradle/src
-WORKDIR /home/spring_backend/gradle/src
+WORKDIR /home/spring_backend/gradle/src/spring_backend
 # Build the Spring Boot application using Gradle
 RUN gradle --no-daemon bootJar
 # Create a new image with the OpenJDK 18 base image
